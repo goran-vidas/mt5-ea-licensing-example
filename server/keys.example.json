@@ -1,0 +1,6 @@
+{
+  "DEMO-1111-2222": {"account": "", "expires": "", "active": true, "note": "any account, no expiry"},
+  "DEMO-BOUND-0001": {"account": "12345678", "expires": "", "active": true, "note": "only account 12345678"},
+  "DEMO-EXPIRED-01": {"account": "", "expires": "2025-01-31", "active": true, "note": "expired"},
+  "DEMO-REVOKED-01": {"account": "", "expires": "", "active": false, "note": "revoked"}
+}
